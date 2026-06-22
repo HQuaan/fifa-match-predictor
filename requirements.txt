@@ -1,0 +1,6 @@
+joblib>=1.4
+kagglehub
+numpy>=1.26
+pandas>=2.2
+scikit-learn==1.9.0
+scipy
